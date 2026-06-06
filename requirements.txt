@@ -1,0 +1,22 @@
+# 阶段 1–2：数学与经典 ML（001–061）
+numpy
+matplotlib
+scikit-learn
+pandas
+jupyter
+
+# 阶段 3–4：深度学习与 Transformer（062–088）
+torch
+
+# 阶段 5：微调（089–099）
+transformers
+datasets
+peft
+accelerate
+# bitsandbytes  # QLoRA（按需）
+
+# 阶段 6：智能体与 RAG（100–116）
+# openai 或 anthropic 等 LLM SDK（按你用的服务安装）
+faiss-cpu
+# chromadb
+# langchain
